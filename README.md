@@ -1,3 +1,13 @@
+# Code and Outputs: Cumulative human impacts on global marine fauna highlight risk to biological and functional diversity
+
+Casey C. O’Hara, Melanie Frazier, Mireia Valle, Nathalie Butt, Kristin Kaschner, Carissa Klein, Benjamin S. Halpern
+
+Published: September 18, 2024, PLOS ONE: https://doi.org/10.1371/journal.pone.0309788
+
+## Abstract
+
+Anthropogenic stressors to marine ecosystems from climate change and human activities  increase extinction risk of species, disrupt ecosystem integrity, and threaten important ecosystem services. Addressing these stressors requires understanding where and to what  extent they are impacting marine biological and functional diversity. We model cumulative  risk of human impact upon 21,159 marine animal species by combining information on species-level vulnerability and spatial exposure to a range of anthropogenic stressors. We  apply this species-level assessment of human impacts to examine patterns of speciesstressor interactions within taxonomic groups. We then spatially map impacts across the  global ocean, identifying locations where climate-driven impacts overlap with fishing, shipping, and land-based stressors to help inform conservation needs and opportunities. Comparing species-level modeled impacts to those based on marine habitats that represent  important marine ecosystems, we find that even relatively untouched habitats may still be  home to species at elevated risk, and that many species-rich coastal regions may be at  greater risk than indicated from habitat-based methods alone. Finally, we incorporate a traitbased metric of functional diversity to identify where impacts to functionally unique species  might pose greater risk to community structure and ecosystem integrity. These complementary lenses of species, function, and habitat provide a richer understanding of threats to  marine biodiversity to help inform efforts to meet conservation targets and ensure sustainability of nature’s contributions to people.
+
 # Organization of repository
 
 All scripts and finalized outputs are contained within the Git-tracked repository.  Most external data and many intermediate files generated in the scripts are stored in an external directory on an NCEAS server.  To reproduce the entire analysis from scratch, you will need to create a similar external file structure (see below for details).  Please feel free to contact Casey O'Hara (ohara@nceas.ucsb.edu) for questions and assistance.
