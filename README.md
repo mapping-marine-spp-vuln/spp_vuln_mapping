@@ -83,7 +83,9 @@ In this directory are four files created in the workflow of the https://github.c
 * `spp_up_down_gapfill_taxa.csv`: taxa-code to taxa/species text
 * `spp_up_down_gapfill_traits.csv`: trait-code to category/trait/value text
 
-See the `get_spp_traits()` function in `common_fxns.R`.
+See the `get_spp_traits()` function in `common_fxns.R` to see how these files are combined into a single dataframe.
+
+🌟**Update**🌟: These files are now available as a [`spp_vuln_framework_traits.zip` file in this KNB repository](https://knb.ecoinformatics.org/view/doi%3A10.5063%2FF1QC0211) .  Note, the names of the files in the `.zip` are slightly different from those in the scripts; you can either rename the files after unzipping, or modify the `get_spp_traits()` function to point to the proper names.
 
 ### Species vulnerability scores
 
@@ -98,6 +100,8 @@ In this directory are four files created in the workflow of the https://github.c
 * `spp_vuln_from_traits_tx.csv`: taxonomic code to species/taxon name
 
 See the `get_spp_vuln()` function in `common_fxns.R`.
+
+🌟**Update**🌟: These files are now available as a [`spp_vuln_framework_scores.zip` file in this KNB repository](https://knb.ecoinformatics.org/view/doi%3A10.5063%2FF1QC0211) .  Note, the names of the files in the `.zip` are slightly different from those in the scripts; you can either rename the files after unzipping, or modify the `get_spp_vuln()` function to point to the correct names.
 
 ### AquaMaps data
 
